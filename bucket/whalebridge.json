@@ -1,5 +1,5 @@
 {
-    "version": "0.8.2",
+    "version": "0.8.3",
     "description": "Relay and tunnel that reaches your own computers' services from anywhere",
     "homepage": "https://github.com/Birditch/WhaleBridge",
     "license": "Apache-2.0",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Birditch/WhaleBridge/releases/download/v0.8.2/whalebridge-windows-amd64.exe#/whale.exe",
-            "hash": "b7e9b3d8b16a88254f27d7285cb902a626aab72308dd95eb6ef910a645229b2b"
+            "url": "https://github.com/Birditch/WhaleBridge/releases/download/v0.8.3/whalebridge-windows-amd64.exe#/whale.exe",
+            "hash": "8e89f15e97915588e027db143868c25f47d8840c955ed3628bb49da3727360a0"
         },
         "arm64": {
-            "url": "https://github.com/Birditch/WhaleBridge/releases/download/v0.8.2/whalebridge-windows-arm64.exe#/whale.exe",
-            "hash": "4eb63fd20f53019098da53ebda901a8c2aa6420bb7f53b7e70314f98f2e156c0"
+            "url": "https://github.com/Birditch/WhaleBridge/releases/download/v0.8.3/whalebridge-windows-arm64.exe#/whale.exe",
+            "hash": "35aeed6aed8ba132f18909fdebbc3a4be5dd155f00e8229bcdccec2a93731a55"
         }
     },
     "post_install": "Set-Content -Path \"$dir\\managed\" -Value 'scoop' -Encoding Ascii",
